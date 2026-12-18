@@ -1,0 +1,65 @@
+B1 – Transaction Types and Their Effect on Balances
+
+Project Title: Shop Management & Stock Tracker
+
+Theme: Ledger and Money Management System
+
+1. Transaction Types
+
+1. Cash Sale
+
+- Records a sale paid immediately by the customer.
+- Increases the cash balance.
+- Records the sales transaction.
+
+2. Credit Sale
+
+- Records goods sold to a customer on credit.
+- Increases the customer's outstanding balance.
+- Updates the customer ledger.
+
+3. Customer Receipt
+
+- Records money received from a customer.
+- Reduces the customer's outstanding balance.
+- Updates the cash or relevant payment account.
+
+4. Supplier Credit Purchase
+
+- Records goods purchased from a supplier on credit.
+- Increases the supplier payable balance.
+- Updates the supplier ledger.
+
+5. Supplier Payment
+
+- Records money paid to a supplier.
+- Reduces the supplier payable balance.
+- Reduces the cash or relevant payment account.
+
+6. Cash Expense
+
+- Records daily shop expenses.
+- Reduces the cash balance.
+- Updates the expense records.
+
+2. Balance Effects Summary
+
+Transaction Type| Customer Balance| Supplier Balance| Cash Balance
+Cash Sale| No change| No change| Increases
+Credit Sale| Increases| No change| No change
+Customer Receipt| Decreases| No change| Increases
+Credit Purchase| No change| Increases| No change
+Supplier Payment| No change| Decreases| Decreases
+Cash Expense| No change| No change| Decreases
+
+3. Example
+
+- Customer credit sale: ₹500 – Customer outstanding becomes ₹500.
+- Customer receipt: ₹200 – Customer outstanding becomes ₹300.
+- Supplier credit purchase: ₹1,000 – Supplier payable becomes ₹1,000.
+- Supplier payment: ₹400 – Supplier payable becomes ₹600.
+- Cash receipt: ₹750 and cash expense: ₹250 – Net cash movement is ₹500.
+
+Purpose
+
+This transaction classification ensures that every financial entry updates the correct ledger and cash balance in the system.
