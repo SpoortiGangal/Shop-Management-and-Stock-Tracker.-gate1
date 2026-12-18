@@ -1,0 +1,24 @@
+A3 – Acceptance Criteria for Key Functional Requirements
+
+Project Title: Shop Management & Stock Tracker
+
+Theme: Ledger and Money Management System
+
+Acceptance Criteria
+
+Requirement ID| Acceptance Criteria / Test
+FR-01 Login| Valid credentials open the dashboard. Invalid credentials deny access and show an error message.
+FR-02 Customer Ledger| An authorised user can add and search a customer account. Duplicate account IDs are rejected.
+FR-03 Supplier Ledger| An authorised user can add and search a supplier account. Duplicate account IDs are rejected.
+FR-04 Sales Entry| A ₹750 cash sale is saved with its date, amount and payment method and appears in transaction history.
+FR-05/06 Customer Credit and Receipt| A ₹500 credit sale followed by a ₹200 receipt leaves ₹300 receivable, assuming no previous balance.
+FR-07/08 Supplier Payable and Payment| A ₹1,000 credit purchase followed by a ₹400 supplier payment leaves ₹600 payable, assuming no previous balance.
+FR-09 Cash Book| A ₹750 cash receipt and ₹250 cash expense produce a net cash movement of ₹500.
+FR-10 Expenses| A ₹300 expense is saved with date, category and description and appears in the expense report.
+FR-11 Cash Balance| Opening cash ₹1,000 plus ₹750 receipt less ₹250 cash payment displays closing cash of ₹1,500.
+FR-13/14 Outstanding Balances| The dashboard shows customer receivables and supplier payables matching the individual ledger accounts.
+FR-16 Reports| A date-range report includes only transactions from the selected period and its totals match sample entries.
+
+Purpose
+
+Acceptance criteria define the expected results of the system and help verify whether the financial transactions and ledger operations work correctly.
