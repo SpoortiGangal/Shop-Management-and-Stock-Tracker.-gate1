@@ -1,0 +1,22 @@
+A2 – Non-Functional Requirements
+
+Project Title: Shop Management & Stock Tracker
+
+Theme: Ledger and Money Management System
+
+Non-Functional Requirements (Measurable)
+
+ID| Requirement| Description and Measurement
+NFR-01| Performance| Common searches and page views should complete within 3 seconds with up to 5,000 sample ledger transactions.
+NFR-02| Reliability| After a valid receipt or payment, the displayed account balance and savedledger balance must match after reloading the page.
+NFR-03| Data Integrity| Every saved financial transaction must update the correct account balance exactly once. Invalid entries must not change balances.
+NFR-04| Security| Only authenticated users can access financial records. Administrator-only actions must be unavailable to non-admin users.
+NFR-05| Usability| A first-time test user should be able to record a basic receipt or expense after no more than 10 minutes of guidance.
+NFR-06| Availability| The application should remain usable during a planned 2-hour demonstration, excluding announced restart or maintenance.
+NFR-07| Backup| A documented database backup containing ledger transactions must be restorable in a verification test.
+NFR-08| Compatibility| The interface should work in the latest stable versions of Google Chrome and Microsoft Edge.
+NFR-09| Maintainability| Source code should separate user interface, financial calculations and database operations, and include setup instructions.
+
+Purpose
+
+These non-functional requirements ensure that the Shop Management & Stock Tracker application is secure, reliable, efficient and easy to use.
