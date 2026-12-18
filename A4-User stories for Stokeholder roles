@@ -1,0 +1,34 @@
+A4 – User Stories for Stakeholder Roles
+
+Project Title: Shop Management & Stock Tracker
+
+Theme: Ledger and Money Management System
+
+User Stories
+
+1. Shopkeeper
+
+- As a shopkeeper, I want to maintain customer ledger accounts so that I can track customer purchases and dues.
+- As a shopkeeper, I want to maintain supplier ledger accounts so that I can track purchases and amounts payable.
+- As a shopkeeper, I want to record customer credit sales and receipts so that customer balances stay accurate.
+- As a shopkeeper, I want to record supplier purchases and payments so that supplier balances stay accurate.
+- As a shopkeeper, I want to record daily cash receipts and expenses so that I can know the cash balance.
+- As a shopkeeper, I want income and expense reports so that I can review the shop's financial activity.
+
+2. Customer (Indirect Stakeholder)
+
+- As a customer, I want an accurate statement of my purchases, payments and remaining balance.
+
+3. Supplier (Indirect Stakeholder)
+
+- As a supplier, I want purchase and payment records to be accurate.
+
+4. Administrator
+
+- As an administrator, I want to protect system access and review financial reports.
+
+Purpose
+
+User stories describe the needs and expectations of different stakeholders who interact with or benefit from the Shop Management & Stock Tracker system.
+
+Note: Customers and suppliers are indirect stakeholders. The shopkeeper records and manages their ledger transactions on their behalf.
