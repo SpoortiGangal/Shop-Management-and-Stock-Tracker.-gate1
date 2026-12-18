@@ -1,0 +1,54 @@
+B2 – Rules That Must Never Be Violated
+
+Project Title: Shop Management & Stock Tracker
+
+Theme: Ledger and Money Management System
+
+1. Financial Safety Rules
+
+Rule 1: No Negative Transaction Amount
+
+- Transaction amount must always be greater than zero.
+- Zero or negative amounts must be rejected.
+- Error message: "Enter an amount greater than zero."
+
+Rule 2: No Duplicate Posting
+
+- Every transaction must have a unique transaction ID.
+- Duplicate transaction IDs must be rejected.
+- Error message: "This transaction ID already exists."
+
+Rule 3: No Orphan Transactions
+
+- Every transaction must be linked to an existing customer or supplier account.
+- Transactions without a valid account must not be saved.
+- Error message: "Select a valid customer or supplier account."
+
+Rule 4: No Overpayment
+
+- Customer receipts must not exceed the outstanding receivable balance.
+- Supplier payments must not exceed the outstanding payable balance.
+- Error message: "Enter an amount not exceeding the outstanding balance."
+
+Rule 5: Required Fields Cannot Be Empty
+
+- Date, account, transaction type and amount are mandatory.
+- Incomplete entries must be rejected.
+- Error message: "Complete all required fields."
+
+Rule 6: No Unauthorised Access
+
+- Only permitted user roles can access restricted financial and user-management functions.
+- Unauthorised access must be blocked.
+- Error message: "Access denied: you do not have permission."
+
+2. Summary
+
+These rules protect the accuracy, security and reliability of customer ledgers, supplier ledgers and financial transactions.
+
+3. Expected Result
+
+- Invalid transactions are rejected.
+- Duplicate entries are blocked.
+- Account balances remain unchanged after rejected transactions.
+- Only authorised users can perform restricted operations.
