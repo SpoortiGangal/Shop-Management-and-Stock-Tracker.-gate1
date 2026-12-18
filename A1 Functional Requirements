@@ -1,0 +1,29 @@
+A1 – Functional Requirements with IDs
+
+Project Title: Shop Management & Stock Tracker
+
+Theme: Ledger and Money Management System
+
+Functional Requirements
+
+ID| Functional Requirement| Stakeholder
+FR-01| The system shall allow authorised users to log in with valid credentials.| Admin / Shopkeeper
+FR-02| The system shall allow the shopkeeper to create, view, edit and search customer ledger accounts.| Shopkeeper
+FR-03| The system shall allow the shopkeeper to create, view, edit and search supplier ledger accounts.| Shopkeeper
+FR-04| The system shall record sales transactions with date, customer, amount and payment method.| Shopkeeper
+FR-05| The system shall record customer credit sales and update outstanding balances.| Shopkeeper
+FR-06| The system shall record customer receipts and reduce outstanding balances.| Shopkeeper
+FR-07| The system shall record supplier purchases and update payable balances.| Shopkeeper
+FR-08| The system shall record supplier payments and reduce payable balances.| Shopkeeper
+FR-09| The system shall record daily cash receipts.| Shopkeeper
+FR-10| The system shall record shop expenses with date, category, amount and description.| Shopkeeper
+FR-11| The system shall calculate the running cash balance.| Shopkeeper
+FR-12| The system shall maintain dated transaction history for customers and suppliers.| Shopkeeper
+FR-13| The system shall display total customer receivables.| Shopkeeper
+FR-14| The system shall display total supplier payables.| Shopkeeper
+FR-15| The system shall allow transactions to be searched and filtered by date, account and transaction type.| Shopkeeper
+FR-16| The system shall generate date-range financial reports.| Shopkeeper / Admin
+FR-17| The system shall restrict user-management functions to an administrator.| Admin
+FR-18| The system shall display confirmation or validation messages after financial entries.| Shopkeeper
+
+Purpose: To ensure accurate management of customer ledgers, supplier ledgers and financial transactions.
