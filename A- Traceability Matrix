@@ -1,0 +1,25 @@
+A5 – Traceability Matrix
+
+Project Title: Shop Management & Stock Tracker
+
+Theme: Ledger and Money Management System
+
+Traceability Matrix
+
+Need ID| Stakeholder Need| Related FR IDs| Verification
+NEED-01| Maintain accurate customer ledger accounts.| FR-02, FR-04, FR-05, FR-06, FR-12| Customer account and balance tests.
+NEED-02| Maintain accurate supplier ledger accounts.| FR-03, FR-07, FR-08, FR-12| Supplier account and payable tests.
+NEED-03| Record daily cash receipts and expenses.| FR-09, FR-10, FR-11| Cash book and closing balance tests.
+NEED-04| Track customer receivables and supplier payables.| FR-05, FR-06, FR-07, FR-08, FR-13, FR-14| Balance calculation tests.
+NEED-05| Review financial activity for a selected period.| FR-15, FR-16| Date filter and report total tests.
+NEED-06| Protect financial records and restrict access.| FR-01, FR-17, FR-18| Login, role-access and validation tests.
+
+Purpose
+
+The traceability matrix connects stakeholder needs with functional requirements and verification methods.
+
+It ensures that every important requirement of the Ledger and Money Management System is covered and can be tested.
+
+Conclusion
+
+The traceability matrix helps maintain requirement coverage, verify system functionality and ensure that the project meets stakeholder expectations.
