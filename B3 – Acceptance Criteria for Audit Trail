@@ -1,0 +1,42 @@
+B3 – Acceptance Criteria for Audit Trail
+
+1. Purpose
+
+The audit trail maintains a record of financial transactions performed in the Shop Management and Stock Tracker system.
+
+2. Audit Trail Details
+
+Each transaction should record:
+
+- Unique Transaction ID
+- Transaction Date
+- Customer or Supplier Name
+- Transaction Type
+- Transaction Amount
+- Payment Method
+- User who recorded the transaction
+- Transaction Status (Accepted or Rejected)
+
+3. Acceptance Criteria
+
+Test ID| Acceptance Criteria| Expected Result
+AT-01| Record a new financial transaction.| Transaction is saved with a unique ID.
+AT-02| View transaction history.| Previously saved transactions are displayed.
+AT-03| Reload the ledger after saving.| The saved transaction remains available.
+AT-04| Enter an invalid transaction.| A validation message is displayed.
+AT-05| Check balances after a rejected transaction.| Customer, supplier and cash balances remain unchanged.
+AT-06| Record a customer credit sale of ₹500 and receipt of ₹200.| Both transactions appear in history and outstanding balance is ₹300.
+
+4. Verification
+
+- Enter sample financial data.
+- Perform the required transaction.
+- Compare actual results with expected results.
+- Check the displayed message and saved ledger after reloading.
+- Record tester name, test date, Pass/Fail status and observations.
+
+5. Expected Outcome
+
+The system should maintain accurate transaction history, prevent duplicate or invalid postings, and ensure that rejected transactions do not change account balances.
+
+Note: These are acceptance criteria to be verified during testing; they do not claim that the features have already been implemented.
